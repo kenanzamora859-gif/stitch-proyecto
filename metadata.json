@@ -1,0 +1,6 @@
+{
+  "name": "GamerHQ Pro",
+  "description": "Premium Video Game Center Management Terminal & Client Console with real-time station tracking, POS, kitchen queue, and analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
